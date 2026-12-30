@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>THACO AGRI</title>
+<link rel="manifest" href="manifest.json"/>
+<link rel="icon" href="icon-192.png"/>
+<meta name="theme-color" content="#0c6b37"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@700;800&display=swap"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;background:#f5f5f5}
+.container{width:100%;max-width:1200px;margin:0 auto;padding:30px 20px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.banner{width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;margin-bottom:35px}
+.banner img{width:720px;max-width:100%;display:block;margin:auto}
+.vn-slogan{margin-top:16px;font-size:56px;font-family:'Be Vietnam Pro',sans-serif;font-weight:800;color:#2e7d32;letter-spacing:0.8px;line-height:1.15}
+.logos{width:100%;display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:45px;margin:30px 0 40px}
+.logos img{width:140px;transition:0.3s}
+.logos img:hover{transform:scale(1.08)}
+.logo-item{display:flex;flex-direction:column;align-items:center;text-decoration:none;color:inherit}
+.logo-name{margin-top:10px;font-size:26px;font-weight:700;color:#2e7d32;letter-spacing:1px}
+.visitor-box{text-align:center;margin:25px 0}
+.visitor-title{font-size:28px;font-weight:bold;color:#f00;margin-bottom:8px}
+.visitor-sub{font-size:16px;color:#666;margin-top:4px}
+.map{width:100%;text-align:center;margin-bottom:40px}
+.map img{width:360px;max-width:100%;display:block;margin:auto}
+.bottom{width:100%;text-align:center}
+.bottom img{width:820px;max-width:100%;display:block;margin:auto}
+@media(max-width:768px){
+  .banner img,.bottom img{width:100%}
+  .vn-slogan{font-size:40px}
+  .logos{gap:18px}
+  .logos img{width:85px}
+  .logo-name{font-size:20px}
+  .map img{width:270px}
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="banner">
+    <img alt="THACO AGRI" src="Enhance.png"/>
+    <div class="vn-slogan">Nâng tầm Nông nghiệp Việt</div>
+  </div>
+
+  <div class="logos">
+    <a class="logo-item" href="https://sn-black.vercel.app/" target="_blank" rel="noopener">
+      <img alt="SN" src="icon-192.png"/>
+      <div class="logo-name">SN</div>
+    </a>
+    <a class="logo-item" href="https://km-flame-three.vercel.app/" target="_blank" rel="noopener">
+      <img alt="KM" src="icon-192.png"/>
+      <div class="logo-name">KM</div>
+    </a>
+    <a class="logo-item" href="https://laos-weld.vercel.app/" target="_blank" rel="noopener">
+      <img alt="ATP" src="icon-192.png"/>
+      <div class="logo-name">ATP</div>
+    </a>
+    <a class="logo-item" href="https://hr-gray-pi.vercel.app/" target="_blank" rel="noopener">
+      <img alt="HR" src="icon-192.png"/>
+      <div class="logo-name">HR</div>
+    </a>
+    <a class="logo-item" href="https://ip-seven-pied.vercel.app/" target="_blank" rel="noopener">
+      <img alt="IP" src="icon-192.png"/>
+      <div class="logo-name">IP</div>
+    </a>
+  </div>
+
+  <div class="visitor-box">
+    <div class="visitor-title">Lượt truy cập</div>
+    <a href="https://www.hitwebcounter.com/webcounter.php" target="_blank" rel="noopener">
+      <img alt="Visitors" src="https://hitwebcounter.com/counter/counter.php?page=1&style=0006&nbdigits=5&type=page&initCount=0"/>
+    </a>
+    <div class="visitor-sub">Visitors</div>
+  </div>
+
+  <div class="map">
+    <img alt="Indochine" src="Indochine.png"/>
+  </div>
+
+  <div class="bottom">
+    <img alt="Nuôi trồng" src="nuoi-trong.png"/>
+  </div>
+</div>
+</body>
+</html>
+```[cite: 7]
+
+Lưu ý để tránh nhầm lần tiếp: file này chỉ sửa **cổng trang chủ** (`Thagrico/Map`). Việc đổi mặc định sang **bản đồ đường (OSM)** cho Ia Puch phải làm ở file `index.html` bên repo **`Thagrico/IP`** (`ip-seven-pied.vercel.app`)[cite: 7].
